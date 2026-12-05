@@ -4,7 +4,7 @@
 GITHUB_PREFIX="https://raw.githubusercontent.com/goodfella-afk/pub_conf/refs/heads/main"
 
 # Wkstn globals
-WKSTN_ALACRITTY_TOML="$GITHUB_PREFIX/wkstn/alacritty/alacritty.toml"
+WKSTN_ALACRITTY_TOML="$GITHUB_PREFIX/wkstn/.config/alacritty/alacritty.toml"
 
 WKSTN_BASH_ALIAS="$GITHUB_PREFIX/wkstn/.bash_aliases"
 WKSTN_TMUX_CONF="$GITHUB_PREFIX/wkstn/.tmux.conf"
