@@ -16,9 +16,9 @@ WKSTN_LAZY_SETUP_LUA="$GITHUB_PREFIX/wkstn/.config/nvim/lua/lazy-setup.lua"
 WKSTN_TREESITTER_LUA="$GITHUB_PREFIX/wkstn/.config/nvim/lua/plugins/treesitter.lua"
 WKSTN_VIMWIKI_LUA="$GITHUB_PREFIX/wkstn/.config/nvim/lua/plugins/vimwiki.lua"
 
-WKSTN_GIT_PULL_NOTES="$GITHUB_PREFIX/wkstn/helper-scripts/gitPullNotes.sh"
-WKSTN_GIT_PUSH_NOTES="$GITHUB_PREFIX/wkstn/helper-scripts/gitPushNotes.sh"
-WKSTN_GIT_STATUS_NOTES="$GITHUB_PREFIX/wkstn/helper-scripts/gitStatusNotes.sh"
+WKSTN_GIT_PULL_NOTES="$GITHUB_PREFIX/wkstn/.config/helper-scripts/gitPullNotes.sh"
+WKSTN_GIT_PUSH_NOTES="$GITHUB_PREFIX/wkstn/.config/helper-scripts/gitPushNotes.sh"
+WKSTN_GIT_STATUS_NOTES="$GITHUB_PREFIX/wkstn/.config/helper-scripts/gitStatusNotes.sh"
 
 
 # Dev globals
