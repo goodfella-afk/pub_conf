@@ -1,10 +1,10 @@
 [font]
-size = 14.0
+size = 10.0
 
 [window]
 startup_mode = "Maximized"
 decorations = "None"
 
 [window.padding]
-x = 10
-y = 10
+x = 4
+y = 1
