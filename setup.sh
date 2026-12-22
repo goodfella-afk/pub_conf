@@ -142,6 +142,8 @@ init_dev()
 			mingw64-gcc-c++ \
 			ccache
 	fi
+
+	sudo ln -s /usr/bin/nvim /usr/bin/vim
 }
 
 # Get .vimrc for remote/pluginless work
