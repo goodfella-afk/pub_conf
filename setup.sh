@@ -43,13 +43,13 @@ print_help()
 
 	Following arguments are supported:
 
-	--proxy <http://host:port>   // have this as a first argument if behind a proxy
-	--init-wkstn (-iw)           // (Daily driver - installs nvim,tmux and gets wkstn related configs)
-	--wkstn-get-configs          // (Only reload wkstn related configs)
-	--init-dev (-id)			 // (Dev machine - installs nvim,tmux(latest builds) and gets dev related configs)
-	--dev-get-configs            // (Only reload dev related configs)
-	--get-lsp					 // (WSL/Ubuntu maldev - vim.pack unavailable - using wkstn instead + this to fetch lsp)
-	--get-vimrc                  // (.vimrc and .tmux.conf - remote/pluginless non-dev work)
+	--proxy <http://host:port> // have this as a first argument if behind a proxy
+	--init-wkstn (-iw)         // (Daily driver - installs nvim,tmux and gets wkstn related configs)
+	--wkstn-get-configs        // (Only reload wkstn related configs)
+	--init-dev (-id)           // (Dev machine - installs nvim,tmux(latest builds) and gets dev related configs)
+	--dev-get-configs          // (Only reload dev related configs)
+	--get-lsp                  // (WSL/Ubuntu maldev - vim.pack unavailable - using wkstn instead + this to fetch lsp)
+	--get-vimrc                // (.vimrc and .tmux.conf - remote/pluginless non-dev work)
 
 EOF
 }
