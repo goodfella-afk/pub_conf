@@ -2,7 +2,7 @@
 
 ## Core packages
 
-`sudo apt install xorg i3 lightdm network-manager gcc make pkexec git curl pipewire-audio pavucontrol blueman flameshot`
+`sudo apt install xorg i3 lightdm network-manager gcc make pkexec lxpolkit git curl pipewire-audio pavucontrol blueman flameshot`
 
 ## Touchpad convenience
 
@@ -81,6 +81,9 @@ tztime local {
 ## i3 binds
 
 ```
+# lxpolkit (privileged gui prompt)
+exec --no-startup-id lxpolkit
+
 # xrandr - monitor-above
 bindsym $mod+Ctrl+1 exec "xrandr --output eDP --primary --mode 1920x1080 --rate 60.01 --output HDMI-A-0 --mode 1920x1080 --rate 100.00 --above eDP"
 
