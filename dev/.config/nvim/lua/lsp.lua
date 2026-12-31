@@ -41,6 +41,6 @@ vim.api.nvim_create_autocmd('LspAttach', {
     --      vim.lsp.buf.format({ bufnr = ev.buf, id = client.id, timeout_ms = 1000 })
     --    end,
     --  })
-    end
+    --end
   end,
 })
