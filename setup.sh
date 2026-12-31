@@ -48,6 +48,7 @@ print_help()
 	--wkstn-get-configs          // (Only reload wkstn related configs)
 	--init-dev (-id)			 // (Dev machine - installs nvim,tmux(latest builds) and gets dev related configs)
 	--dev-get-configs            // (Only reload dev related configs)
+	--get-lsp					 // (WSL/Ubuntu maldev - vim.pack unavailable - using wkstn instead + this to fetch lsp)
 	--get-vimrc                  // (.vimrc and .tmux.conf - remote/pluginless non-dev work)
 
 EOF
@@ -146,6 +147,18 @@ init_dev()
 	sudo ln -s /usr/bin/nvim /usr/bin/vim
 }
 
+# WSL - vim.pack unavailable but we want lsp (win maldev)
+get_lsp()
+{
+	curl $DEV_LSP_LUA -o $HOME/.config/nvim/lua/lsp.lua
+
+	mkdir -p $HOME/.config/nvim/lua/lsp
+	curl $DEV_CLANGD_LUA -o $HOME/.config/nvim/lua/lsp/clangd.lua
+	curl $DEV_ROSLYN_LS_LUA -o $HOME/.config/nvim/lua/lsp/roslyn_ls.lua
+
+	echo 'require("lsp")' >> $HOME/.config/nvim/init.lua
+}
+
 # Get .vimrc for remote/pluginless work
 get_vimrc()
 {
@@ -163,7 +176,7 @@ check_args()
 					print_help
 					exit 0
 					;;
-				--proxy|-iw|--init-wkstn|-id|--init-dev|--wkstn-get-configs|--dev-get-configs|--get-vimrc)
+				--proxy|-iw|--init-wkstn|-id|--init-dev|--wkstn-get-configs|--dev-get-configs|--get-lsp|--get-vimrc)
 					;;
 				*)
 					echo -e "\n"$1" is a bad argument, check --help / -h\n"
@@ -210,6 +223,10 @@ run_args()
 				dev_get_configs || exit 1
 				shift
 				;;
+			--get-lsp)
+				get_lsp || exit 1
+				shift
+				;;
 			--get-vimrc)
 				get_vimrc || exit 1
 				shift
@@ -222,7 +239,7 @@ run_args()
 
 #   print_help	; install_nvim_tmux  ; init_wkstn
 #	init_dev    ; wkstn_get_configs	 ; dev_get_configs
-#   check_args  ; run_args
+#   get_lsp		; check_args		 ; run_args
 
 # Main
 check_args $@
